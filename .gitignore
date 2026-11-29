@@ -1,0 +1,16 @@
+# API credentials
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OAuth tokens
+qbo_tokens.json
+
+# OS files
+.DS_Store
+Thumbs.db

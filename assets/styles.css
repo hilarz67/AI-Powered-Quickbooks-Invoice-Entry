@@ -1,0 +1,23 @@
+/* Coquette-inspired styling: native Streamlit widgets remain functional. */
+.stApp { background: #fff9fc; }
+.block-container { max-width: 1320px; padding-top: 2rem; }
+h1, h2, h3 { color: #9d4f76; font-family: Georgia, 'Times New Roman', serif; }
+h1 { letter-spacing: -.025em; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 18px; }
+.stButton > button, .stDownloadButton > button, .stLinkButton > a {
+  border-radius: 999px; border-color: #e7a9c4;
+}
+.stButton > button[kind="primary"] { background: #c86b96; color: white; border-color: #c86b96; }
+.stButton > button[kind="primary"]:hover { background: #ae537e; color: white; border-color: #ae537e; }
+[data-testid="stFileUploader"] { border-radius: 16px; }
+[data-testid="stDataFrame"] { border-radius: 12px; overflow: hidden; }
+.coquette-eyebrow { color: #bb6b94; font-weight: 700; font-size: .8rem; letter-spacing: .15em; }
+.coquette-note { color: #886477; font-size: .95rem; }
+/* Four-stage wizard progress strip */
+.stepper {display:flex;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #f0c5d8;border-radius:16px;padding:18px 22px;margin:16px 0 26px;}
+.step-item {display:flex;align-items:center;gap:10px;flex:1;color:#a78295;font-weight:500;font-size:.95rem;}
+.step-circle {width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#fceaf2;border:2px solid #eab4cc;color:#a64f79;flex-shrink:0;}
+.step-active {color:#934367;font-weight:700;}
+.step-active .step-circle {background:#c86b96;color:#fff;border-color:#c86b96;}
+.step-done .step-circle {background:#e8a6c3;color:#fff;border-color:#e8a6c3;}
+@media(max-width:700px){.stepper{gap:6px;padding:10px}.step-item{font-size:.65rem;gap:4px}.step-circle{width:24px;height:24px;font-size:.75rem}}
