@@ -18,10 +18,9 @@ The editable invoice review table was already part of the original workflow.
 
 ## Demo — End-to-End Workflow
 
-<!-- Add your screen recording here. For example, place a GIF at assets/workflow-demo.gif and uncomment the next line. -->
-<!-- ![Sandbox workflow demo](assets/workflow-demo.gif) -->
+The recording demonstrates batch processing of three invoices using Gemini AI and QuickBooks Online Sandbox, including extraction, review, expense classification and bill creation.
 
-**Screen recording coming soon.** It will show connecting to a QuickBooks Sandbox company, uploading invoices, reviewing Gemini's extracted fields and suggested expense accounts, handling duplicates, and creating bills in QuickBooks.
+https://github.com/user-attachments/assets/08380709-dc44-4bc2-afe3-816843934216
 
 ## Features
 
